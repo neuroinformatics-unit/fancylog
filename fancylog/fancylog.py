@@ -64,7 +64,7 @@ def start_logging(
     log_header
         Header for the log file, if the args are written.
     multiprocessing_aware
-        Log from multiple processes. Default: True
+        Log from multiple processes. Default: False
     write_header
         Write a header for the log file. Default: True
     write_git
