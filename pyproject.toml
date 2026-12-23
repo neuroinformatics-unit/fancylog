@@ -15,6 +15,8 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Operating System :: OS Independent",
     "License :: OSI Approved :: BSD License",
 ]
@@ -105,7 +107,7 @@ docstring-code-format = true # Also format code in docstrings
 [tool.tox]
 legacy_tox_ini = """
 [tox]
-envlist = py{311,312,313}
+envlist = py{311,312,313,314,315}
 isolated_build = True
 
 [gh-actions]
@@ -113,6 +115,8 @@ python =
     3.11: py311
     3.12: py312
     3.13: py313
+    3.14: py314
+    3.15: py315
 
 
 [testenv]
